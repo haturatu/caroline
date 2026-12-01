@@ -3,7 +3,7 @@ module caroline
 go 1.27.3
 
 require (
-	github.com/klauspost/compress v1.20.3
+	github.com/klauspost/compress v1.20.5
 	zombiezen.com/go/sqlite v1.4.2
 )
 
